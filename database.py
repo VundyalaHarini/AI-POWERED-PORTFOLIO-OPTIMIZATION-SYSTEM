@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+pydantic
+yfinance
+pandas
+numpy
+scipy
+scikit-learn
+python-dotenv
+pandas-datareader
+statsmodels
+ta
+requests
